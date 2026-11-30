@@ -2,9 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /operator.html
 Disallow: /app.html
-Disallow: /workscore-lab.html
-Disallow: /workscore-audit-lab.html
-Disallow: /workscore-compare-lab.html
+Disallow: /*lab.html
 Disallow: /building.html
 Disallow: /data-network.html
 Disallow: /changelog.html
