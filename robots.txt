@@ -1,3 +1,16 @@
 User-agent: *
 Allow: /
+Disallow: /operator.html
+Disallow: /app.html
+Disallow: /workscore-lab.html
+Disallow: /workscore-audit-lab.html
+Disallow: /workscore-compare-lab.html
+Disallow: /building.html
+Disallow: /data-network.html
+Disallow: /changelog.html
+Disallow: /work-history-counts.html
+Disallow: /consistency-counts.html
+Disallow: /gig-work-counts.html
+Disallow: /credit-beyond-debt.html
+
 Sitemap: https://www.joinyoupaid.com/sitemap.xml
